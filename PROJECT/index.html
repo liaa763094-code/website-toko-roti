@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Roti Sweet Bakery</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍞 Sweet Bakery</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to Sweet Bakery</h2>
+    <p>Roti lezat, fresh, dan dibuat dengan penuh cinta!</p>
+    <button onclick="location.href='#menu'">
+        Lihat Menu
+    </button>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Menu Roti Kami</h2>
+
+    <div class="produk">
+
+        <div class="card">
+            <img src="C:\Users\USER\Documents\AUREL.jpeg"
+            <h3>Roti Tawar</h3>
+            <p class="harga">Rp15.000</p>
+            <button onclick="pesan('Roti Tawar')">Pesan</button>
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\USER\Documents\LIA.jpeg"
+            <h3>Croissant</h3>
+            <p class="harga">Rp12.000</p>
+            <button onclick="pesan('Croissant')">Pesan</button>
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\USER\Documents\COKLA.jpeg"
+            <h3>Roti Cokelat</h3>
+            <p class="harga">Rp10.000</p>
+            <button onclick="pesan('Roti Cokelat')">Pesan</button>
+        </div>
+
+        <div class="card">
+            <img src="C:\Users\USER\Documents\JESICA.jpeg"
+            <h3>Kue Cokelat</h3>
+            <p class="harga">Rp25.000</p>
+            <button onclick="pesan('Kue Cokelat')">Pesan</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="tentang" id="tentang">
+    <h2>Tentang Sweet Bakery</h2>
+    <p>
+        Sweet Bakery menyediakan berbagai macam roti
+        dan kue yang enak, lembut, serta berkualitas.
+    </p>
+</section>
+
+<footer>
+    <p>@ 2026 Sweet Bakery ! Fresh Every Day </p>
+</footer>
+
+<script>
+    function pesan(nama) {
+        alert("Terima kasih! Kamu memilih " + nama);
+    }
+</script>
+
+</body>
+</html>
